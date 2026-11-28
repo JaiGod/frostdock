@@ -153,9 +153,29 @@ footer h2{margin-bottom:8px;font-size:34px}footer p{color:#8aa4c4;font-size:14px
 #float{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
 #float svg{position:absolute;will-change:transform;filter:drop-shadow(0 0 10px #38bdf855)}
 .glass{background:rgba(4,14,32,.62)}
+
+#crew .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+@media(max-width:900px){#crew .grid{grid-template-columns:repeat(2,1fr)}}
+.pc{padding:18px 14px 16px;text-align:center;cursor:pointer;transition:.2s}
+.pc:hover{border-color:var(--sky2);transform:translateY(-3px)}
+.pc canvas{image-rendering:pixelated;width:128px;height:128px;display:block;margin:0 auto 12px;animation:bob 1.2s steps(2) infinite}
+.pc:nth-child(even) canvas{animation-delay:.6s}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.pc.hop canvas{animation:hop .5s steps(5)}@keyframes hop{50%{transform:translateY(-30px)}}
+.pc b{display:block;font:700 12px Orbitron;letter-spacing:.14em;color:#fff}
+.pc small{display:block;margin-top:6px;color:#8aa4c4;font:11px ui-monospace,Consolas,monospace;letter-spacing:.08em;line-height:1.5}
+
+#read .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+@media(max-width:860px){#read .cols{grid-template-columns:1fr}}
+#read h3{font:600 12px 'Space Grotesk';letter-spacing:.24em;text-transform:uppercase;color:var(--sky2);margin-bottom:12px}
+.lk{display:block;padding:16px 18px;margin-bottom:10px;text-decoration:none;transition:.2s}
+.lk:hover{border-color:var(--sky2);transform:translateX(4px)}
+.lk b{display:block;color:#fff;font:600 15px 'Space Grotesk';line-height:1.35}
+.lk small{display:block;margin-top:5px;color:#8aa4c4;font-size:12.5px;line-height:1.5}
+.lk i{font:normal 11px ui-monospace,Consolas,monospace;letter-spacing:.1em;color:var(--sky2);text-transform:uppercase}
 </style></head><body>
 <div id="neb"></div><canvas id="stars"></canvas><div id="float"></div><canvas id="fx"></canvas>
-<nav><img id="nasalogo" src="nasa-logo.png" alt="NASA" style="height:40px;display:none;border-radius:6px" onload="this.style.display='block'" onerror="this.remove()"><b>FROSTDOCK</b><span class="sp"></span><a href="#challenge">Challenge</a><a href="#model">Model</a><a href="#how">How it works</a><a href="#helio">Heliotrope</a><a href="#eng">Engineering</a><a href="#process">Process</a><a href="#trailer" class="keep">Trailer</a></nav>
+<nav><img id="nasalogo" src="nasa-logo.png" alt="NASA" style="height:40px;display:none;border-radius:6px" onload="this.style.display='block'" onerror="this.remove()"><b>FROSTDOCK</b><span class="sp"></span><a href="#challenge">Challenge</a><a href="#model">Model</a><a href="#how">How it works</a><a href="#helio">Heliotrope</a><a href="#eng">Engineering</a><a href="#process">Process</a><a href="#read">Reading</a><a href="#trailer" class="keep">Trailer</a></nav>
 <main>
 <section id="hero"><div class="bg" id="herobg"></div>
 <div class="in"><div class="tag"><span>NASA HUNCH 2026–27</span><span>Mars Transit Habitat</span><span>Food &amp; bio storage</span></div>
@@ -256,6 +276,13 @@ footer h2{margin-bottom:8px;font-size:34px}footer p{color:#8aa4c4;font-size:14px
 <p style="color:#a8bfd9;font-size:15px;margin-top:8px">The thermal model (lumped-capacitance nodes for food, cold battery and two radiators, with a Hohmann transfer for the Sun distance) was run for 60 days with one passive system switched off at a time. These are outputs of that model with its stated assumptions, not flight data.</p>
 <div style="overflow-x:auto"><table class="ab" id="ab"></table></div></div>
 </div></section>
+
+<section id="crew"><div class="wrap">
+<div class="eyebrow rv">Crew Roster</div><h2 class="rv">Meet the Mission</h2>
+<p class="lead rv">Original 8-bit pixel art made for FROSTDOCK. Click a character.</p>
+<div class="grid" id="pgrid"></div></div></section>
+
+<section id="read"><div class="wrap"><div class="eyebrow rv">Further Reading</div><h2 class="rv">Science &amp; News</h2><p class="lead rv">The research and reporting that shaped FROSTDOCK. Links open in a new tab.</p><div class="cols"><div><h3>Science papers</h3><a class="glass lk rv" href="https://ntrs.nasa.gov/citations/20200001348" target="_blank" rel="noopener"><i>NASA NTRS</i><b>Improvement of Shelf Life for Space Food Through a Hurdle Approach</b><small>Sirmons et al. Why a Mars mission needs food that holds quality for up to 5 years.</small></a><a class="glass lk rv" href="https://ntrs.nasa.gov/api/citations/20190025978/downloads/20190025978.pdf" target="_blank" rel="noopener"><i>NASA NTRS</i><b>Effect of Reduced Temperature Storage on Nutrient &amp; Quality Stability in Space Food</b><small>Cooper, Sirmons et al. Tests colder storage against a 21 °C control.</small></a><a class="glass lk rv" href="https://ntrs.nasa.gov/citations/20160012717" target="_blank" rel="noopener"><i>NASA NTRS</i><b>Food Fortification Stability Study</b><small>Sirmons, Cooper, Douglas. Vitamin stability in spaceflight food over two years.</small></a><a class="glass lk rv" href="https://www.nature.com/articles/s41526-017-0022-z" target="_blank" rel="noopener"><i>npj Microgravity</i><b>Study of nutrient stability in spaceflight foods</b><small>Analysis of foods stored up to 3 years at room temperature; vitamins B1 and C can fall too low.</small></a><a class="glass lk rv" href="https://ntrs.nasa.gov/api/citations/19730020185/downloads/19730020185.pdf" target="_blank" rel="noopener"><i>NASA NTRS</i><b>Variable Conductance Heat Pipes: From the Laboratory to Space</b><small>Kirkpatrick, NASA TM X-62290. The heat-pipe idea behind the VCHP valve.</small></a><a class="glass lk rv" href="https://ntrs.nasa.gov/api/citations/20140002609/downloads/20140002609.pdf" target="_blank" rel="noopener"><i>NASA NTRS</i><b>Development and Testing of a Variable Conductance Thermal Acquisition, Transport, and Switching System</b><small>Bugby, Farmer, Stouffer. Passive variable heat rejection for spacecraft.</small></a><a class="glass lk rv" href="https://ntrs.nasa.gov/api/citations/20220014734/downloads/1_11_version_with%20acknowledgments%20section.pdf" target="_blank" rel="noopener"><i>NASA NTRS</i><b>Capability gaps for the Lunar Surface Habitat and Mars Transit Habitat</b><small>NASA habitat-systems paper on what future transit habitats still need.</small></a></div><div><h3>In the news</h3><a class="glass lk rv" href="https://www.nasa.gov/centers-and-facilities/johnson/keeping-it-fresh-a-space-fridge-for-long-duration-missions/" target="_blank" rel="noopener"><i>NASA</i><b>Keeping it Fresh: A Space Fridge for Long-Duration Missions</b><small>NASA Johnson on a gravity-independent fridge being tested for Mars-class missions.</small></a><a class="glass lk rv" href="https://techcrunch.com/?p=2158519" target="_blank" rel="noopener"><i>TechCrunch</i><b>Zero-gravity space fridge could keep astronaut food fresh for years</b><small>Purdue&rsquo;s microgravity test of a powered fridge, the approach FROSTDOCK avoids.</small></a><a class="glass lk rv" href="https://spectrum.ieee.org/a-fridge-fit-for-space-flight" target="_blank" rel="noopener"><i>IEEE Spectrum</i><b>A Fridge Fit for Space Flight</b><small>How a vapor-compression fridge was adapted for zero gravity.</small></a><a class="glass lk rv" href="https://www.sciencenews.org/blog/science-the-public/food-mars" target="_blank" rel="noopener"><i>Science News</i><b>Food for Mars</b><small>Why NASA says today&rsquo;s space meals lose nutrition and appeal over a multi-year trip.</small></a><a class="glass lk rv" href="https://www.nasa.gov/stem-content/high-school-students-united-with-nasa-to-create-hardware-hunch" target="_blank" rel="noopener"><i>NASA</i><b>High school students United with NASA to Create Hardware (HUNCH)</b><small>The student program behind this project.</small></a></div></div></div></section>
 
 <section id="trailer"><div class="wrap">
 <div class="eyebrow rv">Trailer</div><h2 class="rv">Watch the Mission</h2>
@@ -369,6 +396,22 @@ document.getElementById('ab').innerHTML=`<tr><th>Case</th><th>Food min / max °C
 document.querySelectorAll('#et .tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('#et .tab').forEach(x=>x.classList.toggle('on',x==t));document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id=='p-'+t.dataset.p))});
 document.getElementById('rts').oninput=e=>{const T=+e.target.value+273.15,q=5.670374e-8*.9*13.3*(Math.pow(T,4)-Math.pow(2.7,4));document.getElementById('rt').textContent=e.target.value;document.getElementById('rq').textContent=Math.round(q).toLocaleString()+' W'};
 document.getElementById('cts').oninput=e=>{const T=+e.target.value+273.15,k=Math.exp(-70000/8.314*(1/T-1/294.15));document.getElementById('ct').textContent=e.target.value;document.getElementById('ck').textContent=k<1?'1/'+Math.round(1/k)+'×':k.toFixed(1)+'×'};
+
+/* pixel crew */
+(()=>{const P={K:'#5b7399',W:'#f1f5f9',G:'#94a3b8',B:'#1e4e8c',C:'#38bdf8',O:'#e08a3c',Y:'#fcd34d',R:'#ef4444',L:'#4ade80',P:'#a78bfa',S:'#fcd7b0',D:'#475569'};
+const S=[
+['Astronaut','Crew · opens the −20 °C drawers',['....KKKK....','...KWWWWK...','..KWBBBBWK..','..KWBCCBWK..','..KWBBBBWK..','...KWWWWK...','..KWWWWWWK..','.KWWWRRWWWK.','.KWWWWWWWWK.','.KWWKWWKWWK.','..KKKWWKKK..','...KWWKWWK..','...KGGKGGK..','...KKKKKKK..']],
+['Bio-Core Bot','RFID inventory · no battery',['.....KK.....','.....RK.....','..KKKKKKKK..','..KGGGGGGK..','..KGCGGCGK..','..KGGGGGGK..','..KGKKKKGK..','..KKKKKKKK..','.KGGGGGGGGK.','KGGKBBBBKGGK','KGGKBBBBKGGK','.KKKGGGGKKK.','...KGKKGK...','...KKK.KKK..']],
+['Stowaway','Guards the −80 °C samples',['..K......K..','...K....K...','..KKKKKKKK..','.KLLLLLLLLK.','KLLWKLLKWLLK','KLLKKLLKKLLK','KLLLLLLLLLLK','.KLLKKKKLLK.','..KLLLLLLK..','.KLK.KK.KLK.','KLK......KLK']],
+['Mars Rover','Waits at the destination',['.......KK.......','......KGGK......','..KKKKKKKKKKKK..','.KOOOOOOOOOOOOK.','.KOCCOOOOOOYYOK.','.KOOOOOOOOOOOOK.','..KKKKKKKKKKKK..','.KKKK..KK..KKKK.','KKGGKK.KK.KKGGKK','.KKKK......KKKK.']],
+['Transit Ship','1,100 days, no resupply',['....KK....','...KWWK...','..KWWWWK..','..KWCCWK..','..KWCCWK..','..KWWWWK..','.KWWRRWWK.','KRWWRRWWRK','KR.KWWK.RK','...KOOK...','....YY....']],
+['Meal Pouch','Thermostabilized, stays frozen',['.KKKKKKKK.','KGGGGGGGGK','KGGGGGGGGK','KGBBBBBBGK','KGBWWWWBGK','KGBBBBBBGK','KGGGGGGGGK','KGGGGGGGGK','KGGGGGGGGK','.KKKKKKKK.']],
+['Frost Crystal','The cold battery (PCM)',['.....KK.....','....KCCK....','...KCWCCK...','..KCCWCCCK..','.KKCCWCCKK..','KCCCCWCCCCK.','.KKCCWCCKK..','..KCCWCCCK..','...KCWCCK...','....KCCK....','.....KK.....']],
+['Red Planet','Destination: Mars',['....KKKK....','..KKRRRRKK..','.KRRYYRRRRK.','KKKKKKKKKKKKKK','.KRRRRRRRRK.','..KKRRRRKK..','....KKKK....']]];
+const g=document.getElementById('pgrid');
+S.forEach(([n,r,rows])=>{const w=Math.max(...rows.map(x=>x.length)),h=rows.length,card=document.createElement('div');card.className='glass pc rv';
+const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');rows.forEach((row,j)=>[...row].forEach((ch,i)=>{if(P[ch]){x.fillStyle=P[ch];x.fillRect(i,j,1,1)}}));
+card.appendChild(c);card.insertAdjacentHTML('beforeend',`<b>${n.toUpperCase()}</b><small>${r}</small>`);card.onclick=()=>{card.classList.remove('hop');void card.offsetWidth;card.classList.add('hop')};g.appendChild(card);io.observe(card)})})();
 /* gallery lightbox */
 document.querySelectorAll('.gal img').forEach(i=>i.onclick=()=>{const lb=document.getElementById('lb');lb.innerHTML='<img src="'+i.src+'">';lb.classList.add('on')});document.getElementById('lb').onclick=e=>e.currentTarget.classList.remove('on');
 /* 3D */
