@@ -1,0 +1,1471 @@
+{
+ "parts": [
+  {
+   "id": "P01",
+   "file": "parts/P01_Hull_section_1_quadrant_1.stl",
+   "name": "Hull section 1 quadrant 1",
+   "qty": 1,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P02",
+   "file": "parts/P02_Hull_section_1_quadrant_2.stl",
+   "name": "Hull section 1 quadrant 2",
+   "qty": 1,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P03",
+   "file": "parts/P03_Hull_section_1_quadrant_3.stl",
+   "name": "Hull section 1 quadrant 3",
+   "qty": 1,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P04",
+   "file": "parts/P04_Hull_section_1_quadrant_4.stl",
+   "name": "Hull section 1 quadrant 4",
+   "qty": 1,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P05",
+   "file": "parts/P05_Hull_sections_2_4_quadrant_1.stl",
+   "name": "Hull sections 2-4 quadrant 1",
+   "qty": 3,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P06",
+   "file": "parts/P06_Hull_sections_2_4_quadrant_2.stl",
+   "name": "Hull sections 2-4 quadrant 2",
+   "qty": 3,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P07",
+   "file": "parts/P07_Hull_sections_2_4_quadrant_3.stl",
+   "name": "Hull sections 2-4 quadrant 3",
+   "qty": 3,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P08",
+   "file": "parts/P08_Hull_sections_2_4_quadrant_4.stl",
+   "name": "Hull sections 2-4 quadrant 4",
+   "qty": 3,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P09",
+   "file": "parts/P09_Hull_section_5_quadrant_1.stl",
+   "name": "Hull section 5 quadrant 1",
+   "qty": 1,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P10",
+   "file": "parts/P10_Hull_section_5_quadrant_2.stl",
+   "name": "Hull section 5 quadrant 2",
+   "qty": 1,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P11",
+   "file": "parts/P11_Hull_section_5_quadrant_3.stl",
+   "name": "Hull section 5 quadrant 3",
+   "qty": 1,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P12",
+   "file": "parts/P12_Hull_section_5_quadrant_4.stl",
+   "name": "Hull section 5 quadrant 4",
+   "qty": 1,
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "step": 2,
+   "size_mm": [
+    127.0,
+    127.0,
+    100.0
+   ]
+  },
+  {
+   "id": "P13",
+   "file": "parts/P13_Drawer_F_01_tray_1_front.stl",
+   "name": "Drawer F-01 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P14",
+   "file": "parts/P14_Drawer_tray_2_F_01_to_F_06_open_outward.stl",
+   "name": "Drawer tray 2, F-01 to F-06 (open outward)",
+   "qty": 18,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    55.2,
+    53.0,
+    105.0
+   ]
+  },
+  {
+   "id": "P15",
+   "file": "parts/P15_Drawer_tray_5_F_01_to_F_06_open_outward.stl",
+   "name": "Drawer tray 5, F-01 to F-06 (open outward)",
+   "qty": 6,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    55.2,
+    55.4,
+    105.0
+   ]
+  },
+  {
+   "id": "P16",
+   "file": "parts/P16_Drawer_F_02_tray_1_front.stl",
+   "name": "Drawer F-02 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P17",
+   "file": "parts/P17_Drawer_F_03_tray_1_front.stl",
+   "name": "Drawer F-03 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P18",
+   "file": "parts/P18_Drawer_F_04_tray_1_front.stl",
+   "name": "Drawer F-04 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P19",
+   "file": "parts/P19_Drawer_F_05_tray_1_front.stl",
+   "name": "Drawer F-05 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P20",
+   "file": "parts/P20_Drawer_F_06_tray_1_front.stl",
+   "name": "Drawer F-06 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P21",
+   "file": "parts/P21_Drawer_F_07_tray_1_front.stl",
+   "name": "Drawer F-07 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P22",
+   "file": "parts/P22_Drawer_tray_2_F_07_to_F_12_open_inward.stl",
+   "name": "Drawer tray 2, F-07 to F-12 (open inward)",
+   "qty": 18,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    55.2,
+    53.0,
+    105.0
+   ]
+  },
+  {
+   "id": "P23",
+   "file": "parts/P23_Drawer_tray_5_F_07_to_F_12_open_inward.stl",
+   "name": "Drawer tray 5, F-07 to F-12 (open inward)",
+   "qty": 6,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    55.2,
+    55.4,
+    105.0
+   ]
+  },
+  {
+   "id": "P24",
+   "file": "parts/P24_Drawer_F_08_tray_1_front.stl",
+   "name": "Drawer F-08 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P25",
+   "file": "parts/P25_Drawer_F_09_tray_1_front.stl",
+   "name": "Drawer F-09 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P26",
+   "file": "parts/P26_Drawer_F_10_tray_1_front.stl",
+   "name": "Drawer F-10 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P27",
+   "file": "parts/P27_Drawer_F_11_tray_1_front.stl",
+   "name": "Drawer F-11 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P28",
+   "file": "parts/P28_Drawer_F_12_tray_1_front.stl",
+   "name": "Drawer F-12 tray 1 (front)",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    57.5,
+    55.1,
+    103.1
+   ]
+  },
+  {
+   "id": "P29",
+   "file": "parts/P29_Drawer_handle.stl",
+   "name": "Drawer handle",
+   "qty": 12,
+   "filament": "Blue PETG",
+   "colour": "blue",
+   "step": 5,
+   "size_mm": [
+    30.0,
+    4.0,
+    9.0
+   ]
+  },
+  {
+   "id": "P30",
+   "file": "parts/P30_PCM_core_segment.stl",
+   "name": "PCM core segment",
+   "qty": 5,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 3,
+   "size_mm": [
+    114.8,
+    114.8,
+    99.0
+   ]
+  },
+  {
+   "id": "P31",
+   "file": "parts/P31_PCM_fill_plug.stl",
+   "name": "PCM fill plug",
+   "qty": 5,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 3,
+   "size_mm": [
+    10.0,
+    10.0,
+    5.5
+   ]
+  },
+  {
+   "id": "P32",
+   "file": "parts/P32_PCM_face_plate.stl",
+   "name": "PCM face plate",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 4,
+   "size_mm": [
+    115.0,
+    115.0,
+    4.4
+   ]
+  },
+  {
+   "id": "P33",
+   "file": "parts/P33_Sight_port_insert.stl",
+   "name": "Sight-port insert",
+   "qty": 4,
+   "filament": "White PETG",
+   "colour": "white",
+   "step": 4,
+   "size_mm": [
+    8.6,
+    8.6,
+    3.0
+   ]
+  },
+  {
+   "id": "P34",
+   "file": "parts/P34_Inner_glow_ring.stl",
+   "name": "Inner glow ring",
+   "qty": 1,
+   "filament": "Clear / translucent PETG",
+   "colour": "glow",
+   "step": 4,
+   "size_mm": [
+    65.4,
+    65.4,
+    4.4
+   ]
+  },
+  {
+   "id": "P35",
+   "file": "parts/P35_Hinge_block.stl",
+   "name": "Hinge block",
+   "qty": 2,
+   "filament": "Black PETG",
+   "colour": "black",
+   "step": 4,
+   "size_mm": [
+    7.9,
+    7.1,
+    4.4
+   ]
+  },
+  {
+   "id": "P36",
+   "file": "parts/P36_Latch_dog.stl",
+   "name": "Latch dog",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 4,
+   "size_mm": [
+    7.8,
+    7.8,
+    3.4
+   ]
+  },
+  {
+   "id": "P37",
+   "file": "parts/P37_Latch_dog.stl",
+   "name": "Latch dog",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 4,
+   "size_mm": [
+    7.8,
+    7.8,
+    3.4
+   ]
+  },
+  {
+   "id": "P38",
+   "file": "parts/P38_Latch_dog.stl",
+   "name": "Latch dog",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 4,
+   "size_mm": [
+    7.8,
+    7.8,
+    3.4
+   ]
+  },
+  {
+   "id": "P39",
+   "file": "parts/P39_Latch_dog.stl",
+   "name": "Latch dog",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 4,
+   "size_mm": [
+    7.8,
+    7.8,
+    3.4
+   ]
+  },
+  {
+   "id": "P40",
+   "file": "parts/P40_Bio_hatch.stl",
+   "name": "Bio hatch",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 4,
+   "size_mm": [
+    58.8,
+    58.8,
+    21.0
+   ]
+  },
+  {
+   "id": "P41",
+   "file": "parts/P41_Handwheel.stl",
+   "name": "Handwheel",
+   "qty": 1,
+   "filament": "Blue PETG",
+   "colour": "blue",
+   "step": 4,
+   "size_mm": [
+    40.0,
+    40.0,
+    6.0
+   ]
+  },
+  {
+   "id": "P42",
+   "file": "parts/P42_Bio_dewar_tube.stl",
+   "name": "Bio dewar tube",
+   "qty": 2,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 4,
+   "size_mm": [
+    59.2,
+    59.2,
+    165.1
+   ]
+  },
+  {
+   "id": "P43",
+   "file": "parts/P43_Bio_dewar_tube.stl",
+   "name": "Bio dewar tube",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 4,
+   "size_mm": [
+    59.2,
+    59.2,
+    165.1
+   ]
+  },
+  {
+   "id": "P44",
+   "file": "parts/P44_Cryovial_rack.stl",
+   "name": "Cryovial rack",
+   "qty": 2,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 4,
+   "size_mm": [
+    54.8,
+    54.8,
+    60.0
+   ]
+  },
+  {
+   "id": "P45",
+   "file": "parts/P45_Cryovial.stl",
+   "name": "Cryovial",
+   "qty": 16,
+   "filament": "White PETG",
+   "colour": "white",
+   "step": 4,
+   "size_mm": [
+    12.6,
+    12.6,
+    47.0
+   ]
+  },
+  {
+   "id": "P46",
+   "file": "parts/P46_Heat_pipe_rod_piece_1_of_3.stl",
+   "name": "Heat-pipe rod, piece 1 of 3",
+   "qty": 6,
+   "filament": "Silver PETG",
+   "colour": "metal",
+   "step": 3,
+   "size_mm": [
+    175.7,
+    5.5,
+    5.5
+   ]
+  },
+  {
+   "id": "P47",
+   "file": "parts/P47_Heat_pipe_rod_piece_2_of_3.stl",
+   "name": "Heat-pipe rod, piece 2 of 3",
+   "qty": 6,
+   "filament": "Silver PETG",
+   "colour": "metal",
+   "step": 3,
+   "size_mm": [
+    175.7,
+    5.5,
+    5.5
+   ]
+  },
+  {
+   "id": "P48",
+   "file": "parts/P48_Heat_pipe_rod_piece_3_of_3.stl",
+   "name": "Heat-pipe rod, piece 3 of 3",
+   "qty": 6,
+   "filament": "Silver PETG",
+   "colour": "metal",
+   "step": 3,
+   "size_mm": [
+    170.7,
+    5.5,
+    5.5
+   ]
+  },
+  {
+   "id": "P49",
+   "file": "parts/P49_End_cap_petal.stl",
+   "name": "End-cap petal",
+   "qty": 1,
+   "filament": "Gold / silk-gold PETG",
+   "colour": "gold",
+   "step": 6,
+   "size_mm": [
+    127.0,
+    127.0,
+    19.6
+   ]
+  },
+  {
+   "id": "P50",
+   "file": "parts/P50_End_cap_petal.stl",
+   "name": "End-cap petal",
+   "qty": 1,
+   "filament": "Gold / silk-gold PETG",
+   "colour": "gold",
+   "step": 6,
+   "size_mm": [
+    127.0,
+    127.0,
+    19.6
+   ]
+  },
+  {
+   "id": "P51",
+   "file": "parts/P51_End_cap_petal.stl",
+   "name": "End-cap petal",
+   "qty": 1,
+   "filament": "Gold / silk-gold PETG",
+   "colour": "gold",
+   "step": 6,
+   "size_mm": [
+    127.0,
+    127.0,
+    19.6
+   ]
+  },
+  {
+   "id": "P52",
+   "file": "parts/P52_End_cap_petal.stl",
+   "name": "End-cap petal",
+   "qty": 1,
+   "filament": "Gold / silk-gold PETG",
+   "colour": "gold",
+   "step": 6,
+   "size_mm": [
+    127.0,
+    127.0,
+    19.6
+   ]
+  },
+  {
+   "id": "P53",
+   "file": "parts/P53_Heat_pipe_manifold_hub.stl",
+   "name": "Heat-pipe manifold hub",
+   "qty": 1,
+   "filament": "Gold / silk-gold PETG",
+   "colour": "gold",
+   "step": 6,
+   "size_mm": [
+    99.2,
+    99.2,
+    22.0
+   ]
+  },
+  {
+   "id": "P54",
+   "file": "parts/P54_Boom_mast.stl",
+   "name": "Boom mast",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 6,
+   "size_mm": [
+    20.0,
+    20.0,
+    56.0
+   ]
+  },
+  {
+   "id": "P55",
+   "file": "parts/P55_Boom_crossbar.stl",
+   "name": "Boom crossbar",
+   "qty": 1,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 6,
+   "size_mm": [
+    20.0,
+    170.0,
+    18.0
+   ]
+  },
+  {
+   "id": "P56",
+   "file": "parts/P56_Heliotrope_coil.stl",
+   "name": "Heliotrope coil",
+   "qty": 2,
+   "filament": "Silver PETG",
+   "colour": "metal",
+   "step": 6,
+   "size_mm": [
+    18.7,
+    16.4,
+    4.6
+   ]
+  },
+  {
+   "id": "P57",
+   "file": "parts/P57_Radiator_A.stl",
+   "name": "Radiator A",
+   "qty": 1,
+   "filament": "White PETG",
+   "colour": "white",
+   "step": 6,
+   "size_mm": [
+    80.0,
+    142.0,
+    7.4
+   ]
+  },
+  {
+   "id": "P58",
+   "file": "parts/P58_Radiator_B.stl",
+   "name": "Radiator B",
+   "qty": 1,
+   "filament": "White PETG",
+   "colour": "white",
+   "step": 6,
+   "size_mm": [
+    80.0,
+    142.0,
+    7.4
+   ]
+  },
+  {
+   "id": "P59",
+   "file": "parts/P59_Docking_ring_segment.stl",
+   "name": "Docking-ring segment",
+   "qty": 1,
+   "filament": "Yellow PETG",
+   "colour": "yellow",
+   "step": 7,
+   "size_mm": [
+    47.0,
+    193.7,
+    12.0
+   ]
+  },
+  {
+   "id": "P60",
+   "file": "parts/P60_Docking_ring_segment.stl",
+   "name": "Docking-ring segment",
+   "qty": 1,
+   "filament": "Yellow PETG",
+   "colour": "yellow",
+   "step": 7,
+   "size_mm": [
+    47.0,
+    193.7,
+    12.0
+   ]
+  },
+  {
+   "id": "P61",
+   "file": "parts/P61_Docking_ring_segment.stl",
+   "name": "Docking-ring segment",
+   "qty": 1,
+   "filament": "Yellow PETG",
+   "colour": "yellow",
+   "step": 7,
+   "size_mm": [
+    47.0,
+    193.7,
+    12.0
+   ]
+  },
+  {
+   "id": "P62",
+   "file": "parts/P62_Docking_ring_segment.stl",
+   "name": "Docking-ring segment",
+   "qty": 1,
+   "filament": "Yellow PETG",
+   "colour": "yellow",
+   "step": 7,
+   "size_mm": [
+    47.0,
+    193.7,
+    12.0
+   ]
+  },
+  {
+   "id": "P63",
+   "file": "parts/P63_Docking_latch.stl",
+   "name": "Docking latch",
+   "qty": 8,
+   "filament": "Yellow PETG",
+   "colour": "yellow",
+   "step": 7,
+   "size_mm": [
+    18.0,
+    10.0,
+    9.0
+   ]
+  },
+  {
+   "id": "P64",
+   "file": "parts/P64_Base_saddle.stl",
+   "name": "Base saddle",
+   "qty": 2,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 7,
+   "size_mm": [
+    190.0,
+    60.5,
+    30.0
+   ]
+  },
+  {
+   "id": "P65",
+   "file": "parts/P65_Drawer_stop_pin.stl",
+   "name": "Drawer stop pin",
+   "qty": 12,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 5,
+   "size_mm": [
+    6.0,
+    6.0,
+    7.5
+   ]
+  },
+  {
+   "id": "P66",
+   "file": "parts/P66_Dowel_3_x_12.stl",
+   "name": "Dowel 3 x 12",
+   "qty": 84,
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "step": 2,
+   "size_mm": [
+    3.0,
+    3.0,
+    12.0
+   ]
+  }
+ ],
+ "plates": [
+  {
+   "file": "plates/clear_plate_01.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 2,
+   "contents": {
+    "P12": 1,
+    "P34": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 118.0
+  },
+  {
+   "file": "plates/clear_plate_02.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P03": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 104.0
+  },
+  {
+   "file": "plates/clear_plate_03.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P07": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/clear_plate_04.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P07": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/clear_plate_05.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P07": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/clear_plate_06.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P11": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 117.0
+  },
+  {
+   "file": "plates/clear_plate_07.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P02": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 104.0
+  },
+  {
+   "file": "plates/clear_plate_08.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P06": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/clear_plate_09.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P06": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/clear_plate_10.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P06": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/clear_plate_11.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P10": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 117.0
+  },
+  {
+   "file": "plates/clear_plate_12.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P01": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 104.0
+  },
+  {
+   "file": "plates/clear_plate_13.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P05": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/clear_plate_14.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P05": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/clear_plate_15.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P05": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/clear_plate_16.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P09": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 117.0
+  },
+  {
+   "file": "plates/clear_plate_17.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P04": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 104.0
+  },
+  {
+   "file": "plates/clear_plate_18.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P08": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/clear_plate_19.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P08": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/clear_plate_20.stl",
+   "filament": "Clear / translucent PETG",
+   "colour": "clear",
+   "parts": 1,
+   "contents": {
+    "P08": 1
+   },
+   "height_mm": 100.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/grey_plate_01.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 112,
+   "contents": {
+    "P14": 6,
+    "P54": 1,
+    "P31": 5,
+    "P39": 1,
+    "P36": 1,
+    "P37": 1,
+    "P38": 1,
+    "P65": 12,
+    "P66": 84
+   },
+   "height_mm": 105.0,
+   "grams_est": 107.0
+  },
+  {
+   "file": "plates/grey_plate_02.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 9,
+   "contents": {
+    "P15": 4,
+    "P23": 5
+   },
+   "height_mm": 105.0,
+   "grams_est": 151.0
+  },
+  {
+   "file": "plates/grey_plate_03.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 9,
+   "contents": {
+    "P23": 1,
+    "P13": 1,
+    "P16": 1,
+    "P17": 1,
+    "P18": 1,
+    "P19": 1,
+    "P20": 1,
+    "P21": 1,
+    "P24": 1
+   },
+   "height_mm": 105.0,
+   "grams_est": 177.0
+  },
+  {
+   "file": "plates/grey_plate_04.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 9,
+   "contents": {
+    "P25": 1,
+    "P26": 1,
+    "P27": 1,
+    "P28": 1,
+    "P44": 2,
+    "P22": 3
+   },
+   "height_mm": 105.0,
+   "grams_est": 260.0
+  },
+  {
+   "file": "plates/grey_plate_05.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 9,
+   "contents": {
+    "P22": 9
+   },
+   "height_mm": 105.0,
+   "grams_est": 160.0
+  },
+  {
+   "file": "plates/grey_plate_06.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 9,
+   "contents": {
+    "P22": 6,
+    "P14": 3
+   },
+   "height_mm": 105.0,
+   "grams_est": 153.0
+  },
+  {
+   "file": "plates/grey_plate_07.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 9,
+   "contents": {
+    "P14": 9
+   },
+   "height_mm": 105.0,
+   "grams_est": 139.0
+  },
+  {
+   "file": "plates/grey_plate_08.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 7,
+   "contents": {
+    "P64": 1,
+    "P42": 2,
+    "P43": 1,
+    "P40": 1,
+    "P15": 2
+   },
+   "height_mm": 165.1,
+   "grams_est": 224.0
+  },
+  {
+   "file": "plates/grey_plate_09.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 2,
+   "contents": {
+    "P55": 1,
+    "P32": 1
+   },
+   "height_mm": 18.0,
+   "grams_est": 33.0
+  },
+  {
+   "file": "plates/grey_plate_10.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 2,
+   "contents": {
+    "P30": 1,
+    "P64": 1
+   },
+   "height_mm": 99.0,
+   "grams_est": 203.0
+  },
+  {
+   "file": "plates/grey_plate_11.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 1,
+   "contents": {
+    "P30": 1
+   },
+   "height_mm": 99.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/grey_plate_12.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 1,
+   "contents": {
+    "P30": 1
+   },
+   "height_mm": 99.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/grey_plate_13.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 1,
+   "contents": {
+    "P30": 1
+   },
+   "height_mm": 99.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/grey_plate_14.stl",
+   "filament": "Grey PETG",
+   "colour": "grey",
+   "parts": 1,
+   "contents": {
+    "P30": 1
+   },
+   "height_mm": 99.0,
+   "grams_est": 105.0
+  },
+  {
+   "file": "plates/blue_plate_01.stl",
+   "filament": "Blue PETG",
+   "colour": "blue",
+   "parts": 13,
+   "contents": {
+    "P41": 1,
+    "P29": 12
+   },
+   "height_mm": 9.0,
+   "grams_est": 4.0
+  },
+  {
+   "file": "plates/white_plate_01.stl",
+   "filament": "White PETG",
+   "colour": "white",
+   "parts": 22,
+   "contents": {
+    "P57": 1,
+    "P58": 1,
+    "P45": 16,
+    "P33": 4
+   },
+   "height_mm": 47.0,
+   "grams_est": 81.0
+  },
+  {
+   "file": "plates/gold_plate_01.stl",
+   "filament": "Gold / silk-gold PETG",
+   "colour": "gold",
+   "parts": 1,
+   "contents": {
+    "P51": 1
+   },
+   "height_mm": 19.6,
+   "grams_est": 72.0
+  },
+  {
+   "file": "plates/gold_plate_02.stl",
+   "filament": "Gold / silk-gold PETG",
+   "colour": "gold",
+   "parts": 1,
+   "contents": {
+    "P50": 1
+   },
+   "height_mm": 19.6,
+   "grams_est": 72.0
+  },
+  {
+   "file": "plates/gold_plate_03.stl",
+   "filament": "Gold / silk-gold PETG",
+   "colour": "gold",
+   "parts": 1,
+   "contents": {
+    "P49": 1
+   },
+   "height_mm": 19.6,
+   "grams_est": 72.0
+  },
+  {
+   "file": "plates/gold_plate_04.stl",
+   "filament": "Gold / silk-gold PETG",
+   "colour": "gold",
+   "parts": 1,
+   "contents": {
+    "P52": 1
+   },
+   "height_mm": 19.6,
+   "grams_est": 72.0
+  },
+  {
+   "file": "plates/gold_plate_05.stl",
+   "filament": "Gold / silk-gold PETG",
+   "colour": "gold",
+   "parts": 1,
+   "contents": {
+    "P53": 1
+   },
+   "height_mm": 22.0,
+   "grams_est": 93.0
+  },
+  {
+   "file": "plates/yellow_plate_01.stl",
+   "filament": "Yellow PETG",
+   "colour": "yellow",
+   "parts": 12,
+   "contents": {
+    "P61": 1,
+    "P59": 1,
+    "P60": 1,
+    "P62": 1,
+    "P63": 8
+   },
+   "height_mm": 12.0,
+   "grams_est": 58.0
+  },
+  {
+   "file": "plates/metal_plate_01.stl",
+   "filament": "Silver PETG",
+   "colour": "metal",
+   "parts": 20,
+   "contents": {
+    "P56": 2,
+    "P46": 6,
+    "P47": 6,
+    "P48": 6
+   },
+   "height_mm": 5.5,
+   "grams_est": 45.0
+  },
+  {
+   "file": "plates/black_plate_01.stl",
+   "filament": "Black PETG",
+   "colour": "black",
+   "parts": 2,
+   "contents": {
+    "P35": 2
+   },
+   "height_mm": 4.4,
+   "grams_est": 0.0
+  }
+ ],
+ "totals": {
+  "parts": 276,
+  "unique": 66,
+  "plates": 44,
+  "grams_est": 4741
+ },
+ "steps": [
+  "Print every plate (or every part at its quantity).",
+  "Hull: join each section's 4 quadrants with dowels (2 per joint face), then stack sections S1 (front, has LED pockets and stop-pin holes) to S5 (rear, closed cells) with dowels through the ribs.",
+  "Core: fill each PCM core segment through its port with gel or saltwater (leave ~10 % room to freeze) and push in the fill plug. Stack the 5 segments in the hull hub with the 18 heat-pipe rods (3 per line, spigot into socket) running through the sleeves.",
+  "Bio core and vault door: drop the 3 dewar tubes into the core bore (closed tube last), then the 2 racks and 16 vials. Fit the PCM face plate, glow ring, 4 sight-port inserts, 4 latch dogs, 2 hinge blocks, the bio hatch and the blue handwheel.",
+  "Drawers: for each drawer, slide trays 2-5 onto the tray in front of them (the dovetail slides in from the open side). Snap the blue handle into tray 1. Load food packets, slide the drawer into its cell (F-01 to F-12 run clockwise from the left), then push its stop pin into the small hole on section S1 above it.",
+  "Rear: fit the 4 end-cap petals and the manifold hub over the rod ends (dowels into the S5 rib), then the boom mast, crossbar, the 2 heliotrope coils and radiators A and B.",
+  "Front and base: fit the 4 docking-ring segments around the S1 rib and the 8 latches (dowel pivots). Set the hull on the 2 base saddles under the S1/S2 and S4/S5 joints. Paint the recessed hazard stripes black.",
+  "Test (HUNCH): pre-cool, load frozen packets, set the radiators and boom in a ventilated dry-ice box, and log temperatures nearest and farthest from the vault door. Cooling power is 0 W."
+ ]
+}
