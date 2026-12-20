@@ -2,6 +2,13 @@
 
 276 parts, 66 unique part files, 44 ready-to-slice build plates (220 x 220 mm). Units: mm. Every file is a closed, manifold solid lying flat on z = 0, already in its print orientation.
 
+## Which file to use (important)
+
+- **Printing:** use the files in `plates/` (or `parts/`). Each plate fits a 220 x 220 mm bed and is under 40,000 triangles.
+- **Tinkercad / viewing the whole vehicle:** `FROSTDOCK_assembled_whole_tinkercad.stl` (about 250,000 triangles, under Tinkercad's 300,000 limit; slightly simplified, for looking at only, not for printing).
+- **Full-detail assembled model in 3 pieces:** `FROSTDOCK_assembled_1_...`, `_2_...`, `_3_...` (each under 300,000 triangles). They share one origin, so they line up in Blender or a slicer; Tinkercad drops each import on the ground separately, so line them up by hand there.
+- Do not try to print the old combined layout file: it was a 1.1 m sheet of all parts and is too big for any bed or for Tinkercad.
+
 ## How to use these files
 
 1. Easiest: slice each file in `plates/`. Each plate is one filament colour and fits a 220 x 220 mm bed. Plate origin is the bed centre.
