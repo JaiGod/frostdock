@@ -173,9 +173,17 @@ footer h2{margin-bottom:8px;font-size:34px}footer p{color:#8aa4c4;font-size:14px
 .lk b{display:block;color:#fff;font:600 15px 'Space Grotesk';line-height:1.35}
 .lk small{display:block;margin-top:5px;color:#8aa4c4;font-size:12.5px;line-height:1.5}
 .lk i{font:normal 11px ui-monospace,Consolas,monospace;letter-spacing:.1em;color:var(--sky2);text-transform:uppercase}
+#printkit .pk-chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+#printkit .pk-chips span{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:500 12px 'Space Grotesk';letter-spacing:.08em;color:#cfe4fb;background:rgba(14,165,233,.06)}
+#printkit .pk-bp{display:block;padding:10px;margin-top:8px}#printkit .pk-bp img{display:block;width:100%;height:auto;border-radius:10px}
+#pk3d{height:min(70vh,560px);margin-top:22px;position:relative;overflow:hidden;cursor:grab}#pk3d canvas{display:block}
+#printkit .pk-hint{position:absolute;left:16px;bottom:14px;font:500 12px 'Space Grotesk';letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+#printkit .pk-load{position:absolute;inset:0;display:grid;place-items:center;font:500 13px 'Space Grotesk';letter-spacing:.14em;text-transform:uppercase;color:var(--mut);pointer-events:none}
+#printkit .pk-dl{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+#printkit .pk-note{color:var(--mut);font-size:14px;margin-top:18px;max-width:820px}
 </style></head><body>
 <div id="neb"></div><canvas id="stars"></canvas><div id="float"></div><canvas id="fx"></canvas>
-<nav><img id="nasalogo" src="nasa-logo.png" alt="NASA" style="height:40px;display:none;border-radius:6px" onload="this.style.display='block'" onerror="this.remove()"><b>FROSTDOCK</b><span class="sp"></span><a href="#challenge">Challenge</a><a href="#model">Model</a><a href="#how">How it works</a><a href="#helio">Heliotrope</a><a href="#eng">Engineering</a><a href="#process">Process</a><a href="#read">Reading</a><a href="#trailer" class="keep">Trailer</a></nav>
+<nav><img id="nasalogo" src="nasa-logo.png" alt="NASA" style="height:40px;display:none;border-radius:6px" onload="this.style.display='block'" onerror="this.remove()"><b>FROSTDOCK</b><span class="sp"></span><a href="#challenge">Challenge</a><a href="#model">Model</a><a href="#how">How it works</a><a href="#helio">Heliotrope</a><a href="#eng">Engineering</a><a href="#process">Process</a><a href="#printkit">Print Kit</a><a href="#read">Reading</a><a href="#trailer" class="keep">Trailer</a></nav>
 <main>
 <section id="hero"><div class="bg" id="herobg"></div>
 <div class="in"><div class="tag"><span>NASA HUNCH 2026–27</span><span>Mars Transit Habitat</span><span>Food &amp; bio storage</span></div>
@@ -277,6 +285,15 @@ footer h2{margin-bottom:8px;font-size:34px}footer p{color:#8aa4c4;font-size:14px
 <div style="overflow-x:auto"><table class="ab" id="ab"></table></div></div>
 </div></section>
 
+<section id="printkit"><div class="wrap">
+<div class="eyebrow rv">Print Kit</div><h2 class="rv">Blueprint &amp; 3D-Printable Prototype</h2>
+<p class="lead rv">The 2&nbsp;ft&sup3; HUNCH prototype as a print kit: one drawer section of FROSTDOCK sized for a &Oslash;254&nbsp;&times;&nbsp;610&nbsp;mm (10&nbsp;in&nbsp;&times;&nbsp;24&nbsp;in) acrylic tube, about 1:7.9 of the flight hull. One STL holds 63 separate parts; split it into objects in your slicer and print each one.</p>
+<div class="pk-chips rv"><span>&Oslash;254 &times; 610 mm envelope</span><span>1.09 ft&sup3; &lt; 2 ft&sup3; limit</span><span>12 drawers + 12 food pouches</span><span>Bio dewar + 8 cryovials</span><span>PCM jacket + 6 heat pipes</span><span>Docking ring + 8 latches</span><span>63 parts &middot; PETG</span></div>
+<a class="glass rv pk-bp" href="printkit/FROSTDOCK_blueprint.svg" target="_blank" rel="noopener"><img src="printkit/FROSTDOCK_blueprint.svg" alt="FROSTDOCK prototype blueprint: cross-section, longitudinal section, drawer and pouch detail, parts list" loading="lazy"></a>
+<div class="glass rv" id="pk3d"><div class="pk-hint">Drag to orbit &middot; scroll to zoom</div><div class="pk-load" id="pkload">Loading print kit&hellip;</div></div>
+<div class="pk-dl rv"><a class="btn p" href="printkit/FROSTDOCK_prototype_print_kit.stl" download>Download STL (all 63 parts)</a><a class="btn" href="printkit/FROSTDOCK_blueprint.svg" download>Blueprint SVG</a><a class="btn" href="printkit/FROSTDOCK_blueprint.png" download>Blueprint PNG</a></div>
+<p class="pk-note rv">Not printed: the acrylic tube, foam end caps and zone wall, Mylar MLI, the aluminum radiator plate that rests on dry ice, and the gel or saltwater PCM packs. Pins are 1.75&nbsp;mm filament (all pin holes &Oslash;2.0). Print drawers back-end down and the cabinet back-wall down; no supports needed.</p>
+</div></section>
 <section id="crew"><div class="wrap">
 <div class="eyebrow rv">Crew Roster</div><h2 class="rv">Meet the Mission</h2>
 <p class="lead rv">Original 8-bit pixel art made for FROSTDOCK. Click a character.</p>
@@ -443,4 +460,26 @@ let vis=false;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(host)
 (function loop(){requestAnimationFrame(loop);if(!vis)return;const s=+document.getElementById('v3s').value*Math.PI/180,on=document.getElementById('v3h').checked;
 sun.position.set(0,Math.sin(s)*8,Math.cos(s)*8);const ang=on?Math.atan2(Math.sin(s),Math.cos(s)):Math.PI/2;pan.forEach(g=>g.rotation.x+=((-ang+Math.PI/2*0)-g.rotation.x)*.06);
 if(document.getElementById('v3r').checked)ry+=.004;G.rotation.set(rx,ry,0);const cp=new THREE.Vector3(0,0,dist);C.position.copy(cp);C.lookAt(0,0,0);G.position.x=-.4;R.render(S,C)})()})();
+</script><script>
+/* print kit STL viewer */
+(()=>{const host=document.getElementById('pk3d');if(!window.THREE||!host)return;let started=false;
+function start(){started=true;
+const R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(2,devicePixelRatio));host.prepend(R.domElement);
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(36,1,1,5000);
+S.add(new THREE.HemisphereLight(0xcfe8ff,0x0b1a30,1.1));const d=new THREE.DirectionalLight(0xffffff,1.6);d.position.set(300,600,400);S.add(d);
+const G=new THREE.Group();S.add(G);let rx=-.55,ry=.5,dist=820,drag=false,lx=0,ly=0;
+fetch('printkit/FROSTDOCK_prototype_print_kit.stl').then(r=>r.arrayBuffer()).then(b=>{const v=new DataView(b),n=v.getUint32(80,true),p=new Float32Array(n*9);
+for(let i=0;i<n;i++){const o=84+i*50+12;for(let k=0;k<9;k++)p[i*9+k]=v.getFloat32(o+k*4,true)}
+const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));g.rotateX(-Math.PI/2);g.computeVertexNormals();g.computeBoundingBox();
+const c=new THREE.Vector3();g.boundingBox.getCenter(c);g.translate(-c.x,-g.boundingBox.min.y,-c.z);
+const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:0x7cc4f2,roughness:.55,metalness:.1}));G.add(m);
+const grid=new THREE.GridHelper(520,26,0x1e5a96,0x123a66);G.add(grid);document.getElementById('pkload').remove()}).catch(()=>{document.getElementById('pkload').textContent='Could not load the STL'});
+host.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;ly=e.clientY;host.style.cursor='grabbing'});addEventListener('pointerup',()=>{drag=false;host.style.cursor='grab'});
+addEventListener('pointermove',e=>{if(!drag)return;ry+=(e.clientX-lx)*.007;rx=Math.max(-1.4,Math.min(-.05,rx+(e.clientY-ly)*.006));lx=e.clientX;ly=e.clientY});
+host.addEventListener('wheel',e=>{e.preventDefault();dist=Math.max(150,Math.min(1400,dist+e.deltaY*.6))},{passive:false});
+function size(){const w=host.clientWidth,h=host.clientHeight;R.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix()}size();addEventListener('resize',size);
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(host);
+(function loop(){requestAnimationFrame(loop);if(!vis)return;if(!drag)ry+=.0025;
+C.position.set(Math.sin(ry)*Math.cos(rx)*dist,-Math.sin(rx)*dist+60,Math.cos(ry)*Math.cos(rx)*dist);C.lookAt(0,20,0);R.render(S,C)})()}
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting&&!started){start();o.disconnect()}},{rootMargin:'300px'}).observe(host)})();
 </script></body></html>
